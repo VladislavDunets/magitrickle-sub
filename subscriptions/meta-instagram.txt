@@ -1,6 +1,6 @@
 # MagiTrickle subscription: meta-instagram
 # Source: v2fly/domain-list-community: meta
-# Rules: 551
+# Rules: 554
 # Generated automatically. Do not edit manually.
 
 aboutfacebook.com
@@ -13,6 +13,8 @@ acheter-followers-instagram.com
 acheterdesfollowersinstagram.com
 acheterfollowersinstagram.com
 advancediddetection.com
+ai.meta.com
+aidemos.meta.com
 askfacebook.net
 askfacebook.org
 atdmt2.com
@@ -529,6 +531,7 @@ theinstagramhack.com
 threads.com
 threads.net
 toplayerserver.com
+vibes.ai
 viewpointsfromfacebook.com
 wa.me
 web-instagram.net
