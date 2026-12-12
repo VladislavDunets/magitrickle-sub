@@ -1,21 +1,27 @@
 # MagiTrickle subscription: ai
 # Source: v2fly/domain-list-community: openai, google-deepmind, perplexity, xai, deepseek
-# Rules: 92
+# Rules: 99
 # Generated automatically. Do not edit manually.
 
 ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
 ai.google.dev
 ai.studio
+aicode.clients.google.com
+aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
@@ -93,5 +99,6 @@ searchgpt.com
 sora.com
 stitch.withgoogle.com
 turn.livekit.cloud
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 x.ai
