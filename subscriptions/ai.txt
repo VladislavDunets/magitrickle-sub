@@ -1,6 +1,6 @@
 # MagiTrickle subscription: ai
 # Source: v2fly/domain-list-community: openai, google-deepmind, perplexity, xai, deepseek
-# Rules: 99
+# Rules: 100
 # Generated automatically. Do not edit manually.
 
 ^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$
@@ -44,6 +44,7 @@ deepseek.com
 deepseeksvc.com
 flow.google
 flow.google.com
+g.ai
 geller-pa.googleapis.com
 gemini.google
 gemini.google.com
